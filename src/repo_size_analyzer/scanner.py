@@ -54,7 +54,7 @@ def scan_repository(repo_path: Path) -> RepositoryStats:
             file_size = file_path.stat().st_size
 
         except OSError:    
-
+            continue
 
 
 
