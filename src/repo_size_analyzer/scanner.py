@@ -57,7 +57,9 @@ def scan_repository(repo_path: Path) -> RepositoryStats:
             continue
 
         files.append(
-            FileInfo()
+            FileInfo(
+                path=file_path,
+            )
         )
 
     for file_path in repo_path.rglob("*"):
