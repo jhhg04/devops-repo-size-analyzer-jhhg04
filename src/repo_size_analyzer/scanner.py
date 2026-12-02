@@ -56,7 +56,7 @@ def scan_repository(repo_path: Path) -> RepositoryStats:
         except OSError:    
             continue
 
-
+        files.append()
 
     for file_path in repo_path.rglob("*"):
 
