@@ -63,6 +63,8 @@ def scan_repository(repo_path: Path) -> RepositoryStats:
             )
         )
 
+        total_size += file_size
+
     for file_path in repo_path.rglob("*"):
 
         if should_ignore(file_path):
