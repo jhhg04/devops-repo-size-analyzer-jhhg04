@@ -68,10 +68,12 @@ def scan_repository(repo_path: Path) -> RepositoryStats:
         # Accumulate size in parent directories.
         parent = file_path.parent
 
+        while parent != repo_path.parent:
 
 
 
-        
+
+
 
     for file_path in repo_path.rglob("*"):
 
