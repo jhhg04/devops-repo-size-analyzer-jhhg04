@@ -70,7 +70,7 @@ def scan_repository(repo_path: Path) -> RepositoryStats:
 
         while parent != repo_path.parent:
             folder_sizes[parent] = (
-
+                folder_sizes.get(parent, 0) + file_size
 
 
 
