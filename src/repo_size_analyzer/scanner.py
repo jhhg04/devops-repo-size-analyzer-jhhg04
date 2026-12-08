@@ -75,7 +75,23 @@ def scan_repository(repo_path: Path) -> RepositoryStats:
 
 
 
+            parent = parent.parent
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            
 
     for file_path in repo_path.rglob("*"):
 
