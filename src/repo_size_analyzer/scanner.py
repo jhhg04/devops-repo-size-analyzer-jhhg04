@@ -74,6 +74,7 @@ def scan_repository(repo_path: Path) -> RepositoryStats:
             )
 
             if parent == repo_path:
+                break
 
             parent = parent.parent
 
