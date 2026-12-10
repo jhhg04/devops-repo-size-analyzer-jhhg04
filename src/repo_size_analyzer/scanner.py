@@ -78,6 +78,7 @@ def scan_repository(repo_path: Path) -> RepositoryStats:
 
             parent = parent.parent
 
+    elapsed_seconds = time.perf_counter() - start_time
 
 
 
