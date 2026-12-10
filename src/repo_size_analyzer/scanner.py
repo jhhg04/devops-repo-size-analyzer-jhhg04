@@ -80,60 +80,6 @@ def scan_repository(repo_path: Path) -> RepositoryStats:
 
     elapsed_seconds = time.perf_counter() - start_time
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-            
-
-    for file_path in repo_path.rglob("*"):
-
-        if should_ignore(file_path):
-            continue
-
-        if not file_path.is_file():
-            continue
-
-        try:
-            file_size = file_path.stat().st_size
-
-        except (PermissionError, FileNotFoundError, OSError):
-            continue
-
-        files.append(
-            FileInfo(
-                path=file_path,
-                size=file_size,
-            )
-        )
-
-        total_size += file_size
-        file_count += 1
-
-        current_folder = file_path.parent
-
-        while True:
-            folder_sizes[current_folder] = (
-                folder_sizes.get(current_folder, 0)
-                + file_size
-            )
-
-            if current_folder == repo_path:
-                break
-
-            current_folder = current_folder.parent
-
-    elapsed = perf_counter() - start
-
     return RepositoryStats(
         files=files,
         folder_sizes=folder_sizes,
