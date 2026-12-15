@@ -84,6 +84,6 @@ def scan_repository(repo_path: Path) -> RepositoryStats:
         total_files=len(files),
         total_size=total_size,
         files=files,
-        file_count=file_count,
+        folder_sizes=folder_sizes,
         elapsed_seconds=elapsed,
     )    
