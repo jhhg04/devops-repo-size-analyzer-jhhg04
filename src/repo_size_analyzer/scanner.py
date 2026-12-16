@@ -43,12 +43,11 @@ def scan_repository(repo_path: Path) -> RepositoryStats:
             if not should_ignore(current_path / name)
         ]    
 
-    for file_name in file_names:
-        file_path = current_path / file_name
+        for file_name in file_names:
+            file_path = current_path / file_name
 
         try:
-            if file_path.is_symlink() or not
-            file_path.is_file():
+            if file_path.is_symlink() or not file_path.is_file():
                 continue
 
             file_size = file_path.stat().st_size
