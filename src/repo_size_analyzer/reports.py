@@ -1,5 +1,5 @@
 from .formatter import format_size
-from models import RepositoryStats
+from .models import RepositoryStats
 
 def print_summary(stats: RepositoryStats) -> None:
 
