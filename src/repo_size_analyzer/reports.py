@@ -2,6 +2,7 @@ from .formatter import format_size
 from .models import RepositoryStats
 
 def print_summary(stats: RepositoryStats) -> None:
+    """Print general repository statistics."""
 
     average_size = (
         stats.total_size / stats.file_count
