@@ -3,7 +3,7 @@ import time
 from pathlib import Path
 
 from .config import IGNORED_FOLDERS
-from models import FileInfo, RepositoryStats
+from .models import FileInfo, RepositoryStats
 
 def should_ignore(directory: Path) -> bool:
     """Check whether a directory should be ignored."""
