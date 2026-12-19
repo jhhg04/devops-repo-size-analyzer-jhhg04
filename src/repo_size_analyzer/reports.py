@@ -15,7 +15,7 @@ def print_summary(stats: RepositoryStats) -> None:
     print("=" * 100)
 
     print(f"Files analyzed      : {stats.total_files:,}")
-
+    print(f"Total size          : {format_size(stats.total_size)}")
 
 
     
