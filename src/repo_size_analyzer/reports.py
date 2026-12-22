@@ -20,7 +20,7 @@ def print_summary(stats: RepositoryStats) -> None:
     print(f"Directories analyzed: {len(stats.folder_sizes):,}")
     print(f"Scan time           : {stats.elapsed_seconds:.2f} seconds")
 
-
+    print("=" * 100)
     
     print(f"Elapsed time        : {stats.elapsed_seconds:.2f} seconds")
 
