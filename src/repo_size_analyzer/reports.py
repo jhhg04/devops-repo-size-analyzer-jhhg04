@@ -22,7 +22,6 @@ def print_summary(stats: RepositoryStats) -> None:
 
     print("=" * 100)
     
-    print(f"Elapsed time        : {stats.elapsed_seconds:.2f} seconds")
 
 def print_largest_files(
     stats: RepositoryStats,
