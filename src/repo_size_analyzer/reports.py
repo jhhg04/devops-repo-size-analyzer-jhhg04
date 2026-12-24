@@ -29,6 +29,8 @@ def print_largest_files(
 ) -> None:
     """Print the largest files in the repository."""      
 
+    print("\nLARGEST FILES")
+    
     largest_files = sorted(
         stats.files,
         key=lambda file: file.size,
