@@ -25,7 +25,7 @@ def print_summary(stats: RepositoryStats) -> None:
 
 def print_largest_files(
     stats: RepositoryStats,
-    limit: int,
+    limit: int = 100,
 ) -> None:
     """Print the largest files in the repository."""      
 
