@@ -5,7 +5,7 @@ def print_summary(stats: RepositoryStats) -> None:
     """Print general repository statistics."""
 
     average_size = (
-        stats.total_size / stats.file_count
+        stats.total_size / stats.total_files
         if stats.file_count
         else 0
     )
