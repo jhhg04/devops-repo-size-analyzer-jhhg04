@@ -30,6 +30,7 @@ def print_largest_files(
     """Print the largest files in the repository."""      
 
     print("\nLARGEST FILES")
+    print("-" * 100)
     
     largest_files = sorted(
         stats.files,
