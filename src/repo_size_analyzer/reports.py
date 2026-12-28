@@ -36,7 +36,7 @@ def print_largest_files(
         stats.files,
         key=lambda file: file.size,
         reverse=True,
-    )
+    )[:limit]
 
     print()
     print("=" * 100)
