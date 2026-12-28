@@ -38,6 +38,9 @@ def print_largest_files(
         reverse=True,
     )[:limit]
 
+    if not largest_files:
+
+
     print()
     print("=" * 100)
     print(f"TOP {limit} LARGEST FILES")
