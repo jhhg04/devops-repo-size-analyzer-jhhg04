@@ -40,6 +40,13 @@ def print_largest_files(
 
     if not largest_files:
 
+        return
+
+
+
+
+
+
 
     print()
     print("=" * 100)
