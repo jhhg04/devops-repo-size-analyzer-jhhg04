@@ -42,8 +42,7 @@ def print_largest_files(
         print("No files found.")
         return
 
-
-
+    for index, file in enumerate(largest_files, start=1):
 
 
 
