@@ -39,7 +39,7 @@ def print_largest_files(
     )[:limit]
 
     if not largest_files:
-
+        print("No files found.")
         return
 
 
